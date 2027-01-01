@@ -43,13 +43,14 @@
     <section>
       <h2>In short</h2>
       <ul>
-        <li>No login, no account, no ads, no analytics, no tracking.</li>
+        <li>No login and no account. The app itself has no analytics.</li>
         <li>We do not run any server that receives your data.</li>
+        <li>The free app shows <b>Google AdMob</b> ads, which use device identifiers (see <a href="#ads">Advertising</a>).</li>
         <li>The app contacts only <b>bhulekh.uk.gov.in</b> (land records) and <b>Google News</b> (news), and only when you ask.</li>
         <li>Khatauni pages are shown, never saved by the app.</li>
         <li>Notifications are made on your phone and are optional.</li>
       </ul>
-      <p class="hi">कोई लॉगिन, खाता, विज्ञापन या ट्रैकिंग नहीं। हम कोई सर्वर नहीं चलाते जो आपकी जानकारी ले। ऐप केवल भूलेख और Google News से, और केवल आपके मांगने पर जुड़ता है।</p>
+      <p class="hi">कोई लॉगिन या खाता नहीं। हम कोई सर्वर नहीं चलाते जो आपकी जानकारी ले। भूमि अभिलेख भूलेख से और समाचार Google News से, आपके मांगने पर आते हैं। मुफ़्त ऐप Google AdMob विज्ञापन दिखाता है।</p>
     </section>
 
     <section>
@@ -72,6 +73,21 @@
       <p class="hi">सूचनाएं तभी आती हैं जब आप उन्हें चालू करें। ये आपके फ़ोन पर ही बनती हैं (सुबह 8, दोपहर 12, शाम 4, रात 8)। इन्हें कोई सर्वर नहीं भेजता। ये लॉक स्क्रीन पर दिख सकती हैं; सेटिंग्स में कभी भी बंद करें।</p>
     </section>
 
+    <section id="ads">
+      <h2>Advertising (Google AdMob)</h2>
+      <p>The free app shows ads served by Google AdMob (Google LLC):</p>
+      <ul>
+        <li>a <b>banner</b> at the bottom of the screen, placed below the app's tab bar with a gap;</li>
+        <li>a <b>full-screen ad</b> at natural breaks: when a khatauni opens (at most one every 3 minutes), and when you come back to the app after being away (at most once every 30 minutes);</li>
+        <li>an <b>optional ad</b> you may choose to watch before downloading a PNG or PDF. If no ad is available, the file downloads anyway.</li>
+      </ul>
+      <p>To show and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect <b>device identifiers such as the advertising ID</b>, <b>IP address</b> (which can indicate approximate location), <b>interactions with ads</b> and <b>diagnostic information</b>. Google handles this data under its own policies: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+      <p><b>Consent:</b> in regions that require it (such as the EEA, UK and Switzerland), the app shows Google's consent form before any ad is requested. You can change your choice later in the app: Settings → Ad privacy settings.</p>
+      <p><b>Your control:</b> you can reset or delete your advertising ID, or opt out of personalised ads, in Android Settings → Google → Ads (or Settings → Privacy → Ads).</p>
+      <p>Ads never imitate official buttons, seals or notices.</p>
+      <p class="hi">मुफ़्त ऐप Google AdMob विज्ञापन दिखाता है: नीचे बैनर, कुछ स्वाभाविक विरामों पर पूर्ण-स्क्रीन विज्ञापन, और डाउनलोड से पहले वैकल्पिक विज्ञापन। विज्ञापन के लिए Google विज्ञापन ID, IP पता, विज्ञापन गतिविधि और तकनीकी जानकारी अपनी नीतियों के अनुसार ले सकता है। जहां कानूनन आवश्यक है, पहले सहमति फ़ॉर्म दिखता है।</p>
+    </section>
+
     <section>
       <h2>PNG / PDF downloads</h2>
       <p>PNG and PDF files of a khatauni are made on your phone. In the app they open your phone's share menu, and you choose where to save or send them. They contain the names in the record, so share them with care. Each file is marked “अनौपचारिक प्रति · स्रोत: bhulekh.uk.gov.in” (unofficial copy).</p>
@@ -80,9 +96,11 @@
     <section>
       <h2>Permissions</h2>
       <ul>
-        <li><b>Internet</b>: to fetch land records from Bhulekh and news from Google News.</li>
+        <li><b>Internet</b> and <b>network state</b>: to fetch land records from Bhulekh, news from Google News, and ads.</li>
         <li><b>Notifications</b> (Android 13 and later asks you): only to show the notifications you turned on.</li>
-        <li><b>Run at start-up</b> and <b>wake lock</b>: added by the notifications library, so planned notifications still arrive after the phone restarts.</li>
+        <li><b>Run at start-up</b>: so planned notifications come back after the phone restarts.</li>
+        <li><b>Advertising ID</b> (<code>AD_ID</code>) and Android <b>ad services</b> (ad ID, attribution, topics): added by the Google Mobile Ads SDK and used for ads as described above.</li>
+        <li><b>Wake lock</b> and <b>foreground service</b>: added by Google libraries for their own background tasks.</li>
       </ul>
       <p>The app does not ask for location, contacts, camera, microphone, SMS, call log, files or any account.</p>
     </section>
@@ -119,7 +137,7 @@
 
     <section>
       <h2>Contact</h2>
-      <p>Martand Tech Labs · Email: <a href="mailto:martand.techlabs@gmail.com">martand.techlabs@gmail.com</a></p>
+      <p>Martand Tech Labs · Email: <a href="mailto:supportbreakouttrade@gmail.com">supportbreakouttrade@gmail.com</a></p>
     </section>
   </main>
   <footer>© 2027 Martand Tech Labs · Uttarakhand Land Info is an independent app and not an official land-records service.</footer>
